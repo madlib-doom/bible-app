@@ -13,14 +13,32 @@
 }
 
 .hex-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
-  gap: 15px;
-  max-width: 500px;
-  padding: 30px;
-  justify-items: center;
-  align-items: center;
   position: relative;
+  width: 350px;
+  height: 350px;
+  margin: 20px auto;
+}
+
+.letter-wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+.hex-letter.selected {
+  background: #667eea;
+  color: white;
+  border-color: #5568d3;
+  z-index: 2;
+}
+
+.connection-line {
+  position: absolute;
+  height: 3px;
+  background: #667eea;
+  z-index: 1;
+  pointer-events: none;
+  transform-origin: left center;
+  box-shadow: 0 0 4px rgba(102, 126, 234, 0.5);
 }
 
 .hex-grid::before {
@@ -235,4 +253,22 @@
   background: #5568d3;
   transform: translateY(-2px);
 }
+.current-word {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.word-text {
+  letter-spacing: 0.1em;
+}
+
+.incorrect .word-text {
+  color: #c0392b;
+}
+  
 
