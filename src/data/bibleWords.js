@@ -1,0 +1,20 @@
+export const bibleWords = [
+  "Adam",
+  "Moses",
+  "Sarah",
+  "David",
+  "Daniel",
+  "Luke",
+  "Eve",
+  "Elijah",
+  "Jerusalem",
+  "Canaan",
+  "Nazareth",
+  "Herod",
+  "Hannah",
+  "Antioch",
+  "Mesopotamia",
+  "Hebron",
+  "Nineveh",
+  "Asia"
+];
